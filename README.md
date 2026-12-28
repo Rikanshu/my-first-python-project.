@@ -1,6 +1,6 @@
 
 print("sum")
-n = input("enter number1 :")
+n = input("enter number1 :") 
 
 b = input("enter number2 :")
 
